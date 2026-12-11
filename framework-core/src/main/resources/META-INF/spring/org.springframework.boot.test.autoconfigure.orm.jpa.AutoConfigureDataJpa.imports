@@ -1,0 +1,2 @@
+com.platform.framework.persistence.JpaAuditingAutoConfiguration
+com.platform.framework.outbox.OutboxAutoConfiguration

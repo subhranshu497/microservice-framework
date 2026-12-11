@@ -1,0 +1,8 @@
+framework:
+  security:
+    enabled: false
+
+app:
+  clients:
+    inventory:
+      stub-enabled: true

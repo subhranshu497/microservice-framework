@@ -1,0 +1,5 @@
+com.platform.framework.autoconfig.FrameworkWebAutoConfiguration
+com.platform.framework.persistence.JpaAuditingAutoConfiguration
+com.platform.framework.outbox.OutboxAutoConfiguration
+com.platform.framework.security.JwtSecurityAutoConfiguration
+com.platform.framework.openapi.OpenApiAutoConfiguration

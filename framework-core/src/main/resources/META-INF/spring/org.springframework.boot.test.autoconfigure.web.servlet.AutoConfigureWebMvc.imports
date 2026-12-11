@@ -1,0 +1,2 @@
+com.platform.framework.autoconfig.FrameworkWebAutoConfiguration
+com.platform.framework.security.JwtSecurityAutoConfiguration
